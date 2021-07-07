@@ -6,7 +6,7 @@ Use the below-mentioned steps if
 ```
 $ nixos-generate-config
 ```
-(Hint: This step overwrites your existing `/etc/nixos/hardware-configuration.nix`. This NixOS configuration stores any `hardware-configuration.nix` machine-dependently, i.e. at `<git:>/machines/<HOSTNAME>/hardware-configuration.nix`. This way, no machine-dependent `hardware-configuration.nix` will be overwritten except you explicitely do so.)
+(Hint: This step overwrites your existing `/etc/nixos/hardware-configuration.nix`. Using this NixOS configuration, any `hardware-configuration.nix` is stored machine-dependently, i.e. at `/etc/nixos/machines/<HOSTNAME>/hardware-configuration.nix`. This way, no machine-dependent `hardware-configuration.nix` will be overwritten except you explicitely do so in step 3.)
 
 2. Review the generated configuration options in `/etc/nixos/hardware-configuration.nix` and modify the file to your liking.
 
